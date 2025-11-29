@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMI Teachers' AI & Emotion Regulation Survey</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI as Relational Actor in EMI Teachers' Emotion Regulation</h1>
+            <p class="subtitle">Expanding the Interpersonal Dimensions of Emotional Work</p>
+            <div class="intro">
+                <p>Thank you for participating in this research study. This survey investigates how English-Medium Instruction (EMI) teachers in mainland China use generative AI (GenAI) in their emotion regulation practices.</p>
+                <p><strong>Estimated completion time:</strong> 30-35 minutes</p>
+                <p><strong>Confidentiality:</strong> All responses are anonymous and will be used for research purposes only.</p>
+            </div>
+        </header>
+
+        <form id="surveyForm">
+            <!-- Part A: Demographics -->
+            <section class="survey-section">
+                <h2>Part A: Demographic & Professional Context</h2>
+                <p class="section-time">Estimated time: 5-7 minutes</p>
+
+                <div class="question-group">
+                    <label class="question-label">1. Age range: <span class="required">*</span></label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="age" value="20-29" required> 20-29</label>
+                        <label><input type="radio" name="age" value="30-39"> 30-39</label>
+                        <label><input type="radio" name="age" value="40-49"> 40-49</label>
+                        <label><input type="radio" name="age" value="50+"> 50+</label>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">2. Gender: <span class="required">*</span></label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" value="Male" required> Male</label>
+                        <label><input type="radio" name="gender" value="Female"> Female</label>
+                        <label><input type="radio" name="gender" value="Non-binary"> Non-binary</label>
+                        <label><input type="radio" name="gender" value="Prefer not to say"> Prefer not to say</label>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">3. Years of EMI teaching experience: <span class="required">*</span></label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="experience" value="<2" required> Less than 2 years</label>
+                        <label><input type="radio" name="experience" value="2-5"> 2-5 years</label>
+                        <label><input type="radio" name="experience" value="6-10"> 6-10 years</label>
+                        <label><input type="radio" name="experience" value="11-15"> 11-15 years</label>
+                        <label><input type="radio" name="experience" value=">15"> More than 15 years</label>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">4. Institution type: <span class="required">*</span></label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="institution" value="Research-intensive university" required> Research-intensive university</label>
+                        <label><input type="radio" name="institution" value="Teaching-focused university"> Teaching-focused university</label>
+                        <label><input type="radio" name="institution" value="Vocational college"> Vocational college</label>
+                        <label><input type="radio" name="institution" value="Other"> Other: <input type="text" name="institution_other" class="inline-text"></label>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">5. Disciplinary area: <span class="required">*</span></label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="discipline" value="STEM" required> STEM</label>
+                        <label><input type="radio" name="discipline" value="Social Sciences"> Social Sciences</label>
+                        <label><input type="radio" name="discipline" value="Humanities"> Humanities</label>
+                        <label><input type="radio" name="discipline" value="Business"> Business</label>
+                        <label><input type="radio" name="discipline" value="Other"> Other: <input type="text" name="discipline_other" class="inline-text"></label>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">6. English proficiency self-assessment (1=Basic, 5=Native-like): <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <label><input type="radio" name="english_proficiency" value="1" required> 1</label>
+                        <label><input type="radio" name="english_proficiency" value="2"> 2</label>
+                        <label><input type="radio" name="english_proficiency" value="3"> 3</label>
+                        <label><input type="radio" name="english_proficiency" value="4"> 4</label>
+                        <label><input type="radio" name="english_proficiency" value="5"> 5</label>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">7. Primary language(s) of instruction: <span class="required">*</span></label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="language_instruction" value="English only" required> English only</label>
+                        <label><input type="radio" name="language_instruction" value="Mainly English with some Chinese"> Mainly English with some Chinese</label>
+                        <label><input type="radio" name="language_instruction" value="Balanced bilingual"> Balanced bilingual</label>
+                        <label><input type="radio" name="language_instruction" value="Other"> Other: <input type="text" name="language_instruction_other" class="inline-text"></label>
+                    </div>
+                </div>
+
+                <h3>AI Use Context</h3>
+
+                <div class="question-group">
+                    <label class="question-label">8. How long have you been using GenAI tools (ChatGPT, Claude, etc.)? <span class="required">*</span></label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="ai_duration" value="Never used" required> Never used</label>
+                        <label><input type="radio" name="ai_duration" value="<6 months"> Less than 6 months</label>
+                        <label><input type="radio" name="ai_duration" value="6-12 months"> 6-12 months</label>
+                        <label><input type="radio" name="ai_duration" value="1-2 years"> 1-2 years</label>
+                        <label><input type="radio" name="ai_duration" value=">2 years"> More than 2 years</label>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">9. Frequency of GenAI use for teaching-related purposes: <span class="required">*</span></label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="ai_frequency" value="Daily" required> Daily</label>
+                        <label><input type="radio" name="ai_frequency" value="Several times/week"> Several times per week</label>
+                        <label><input type="radio" name="ai_frequency" value="Weekly"> Weekly</label>
+                        <label><input type="radio" name="ai_frequency" value="Monthly"> Monthly</label>
+                        <label><input type="radio" name="ai_frequency" value="Rarely"> Rarely</label>
+                        <label><input type="radio" name="ai_frequency" value="Never"> Never</label>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">10. Primary GenAI tools used (select all that apply): <span class="required">*</span></label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="ai_tools" value="ChatGPT"> ChatGPT</label>
+                        <label><input type="checkbox" name="ai_tools" value="Claude"> Claude</label>
+                        <label><input type="checkbox" name="ai_tools" value="Gemini"> Gemini</label>
+                        <label><input type="checkbox" name="ai_tools" value="Chinese platforms"> Chinese platforms (Kimi, Doubao, etc.)</label>
+                        <label><input type="checkbox" name="ai_tools" value="Other"> Other: <input type="text" name="ai_tools_other" class="inline-text"></label>
+                        <label><input type="checkbox" name="ai_tools" value="None"> None</label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Part B: Emotion Regulation Strategies -->
+            <section class="survey-section">
+                <h2>Part B: Emotion Regulation Strategies</h2>
+                <p class="section-time">Estimated time: 10-12 minutes</p>
+
+                <h3>Traditional Interpersonal Emotion Regulation</h3>
+                <p class="instruction">Rate how frequently you use each strategy when experiencing teaching-related stress or negative emotions (1=Never, 5=Very frequently)</p>
+
+                <div class="subsection">
+                    <h4>Cognitive Reappraisal</h4>
+                    
+                    <div class="question-group">
+                        <label class="question-label">1. I discuss challenging situations with colleagues to gain new perspectives: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="trad_er_1" value="1" required> 1</label>
+                            <label><input type="radio" name="trad_er_1" value="2"> 2</label>
+                            <label><input type="radio" name="trad_er_1" value="3"> 3</label>
+                            <label><input type="radio" name="trad_er_1" value="4"> 4</label>
+                            <label><input type="radio" name="trad_er_1" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">2. I seek feedback from trusted peers to reframe difficulties: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="trad_er_2" value="1" required> 1</label>
+                            <label><input type="radio" name="trad_er_2" value="2"> 2</label>
+                            <label><input type="radio" name="trad_er_2" value="3"> 3</label>
+                            <label><input type="radio" name="trad_er_2" value="4"> 4</label>
+                            <label><input type="radio" name="trad_er_2" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h4>Social Sharing</h4>
+                    
+                    <div class="question-group">
+                        <label class="question-label">3. I share my frustrations with other EMI teachers: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="trad_er_3" value="1" required> 1</label>
+                            <label><input type="radio" name="trad_er_3" value="2"> 2</label>
+                            <label><input type="radio" name="trad_er_3" value="3"> 3</label>
+                            <label><input type="radio" name="trad_er_3" value="4"> 4</label>
+                            <label><input type="radio" name="trad_er_3" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">4. I vent emotional experiences with friends/family: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="trad_er_4" value="1" required> 1</label>
+                            <label><input type="radio" name="trad_er_4" value="2"> 2</label>
+                            <label><input type="radio" name="trad_er_4" value="3"> 3</label>
+                            <label><input type="radio" name="trad_er_4" value="4"> 4</label>
+                            <label><input type="radio" name="trad_er_4" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h4>Seeking Instrumental Support</h4>
+                    
+                    <div class="question-group">
+                        <label class="question-label">5. I ask experienced colleagues for practical advice: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="trad_er_5" value="1" required> 1</label>
+                            <label><input type="radio" name="trad_er_5" value="2"> 2</label>
+                            <label><input type="radio" name="trad_er_5" value="3"> 3</label>
+                            <label><input type="radio" name="trad_er_5" value="4"> 4</label>
+                            <label><input type="radio" name="trad_er_5" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">6. I consult department heads about teaching challenges: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="trad_er_6" value="1" required> 1</label>
+                            <label><input type="radio" name="trad_er_6" value="2"> 2</label>
+                            <label><input type="radio" name="trad_er_6" value="3"> 3</label>
+                            <label><input type="radio" name="trad_er_6" value="4"> 4</label>
+                            <label><input type="radio" name="trad_er_6" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>AI-Mediated Emotion Regulation</h3>
+                <p class="instruction">Rate how frequently you use GenAI for each purpose (1=Never, 5=Very frequently)</p>
+
+                <div class="subsection">
+                    <h4>Emotional Processing</h4>
+                    
+                    <div class="question-group">
+                        <label class="question-label">7. I use GenAI to articulate/organize my feelings about teaching challenges: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="ai_er_7" value="1" required> 1</label>
+                            <label><input type="radio" name="ai_er_7" value="2"> 2</label>
+                            <label><input type="radio" name="ai_er_7" value="3"> 3</label>
+                            <label><input type="radio" name="ai_er_7" value="4"> 4</label>
+                            <label><input type="radio" name="ai_er_7" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">8. I "vent" to GenAI about frustrating classroom experiences: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="ai_er_8" value="1" required> 1</label>
+                            <label><input type="radio" name="ai_er_8" value="2"> 2</label>
+                            <label><input type="radio" name="ai_er_8" value="3"> 3</label>
+                            <label><input type="radio" name="ai_er_8" value="4"> 4</label>
+                            <label><input type="radio" name="ai_er_8" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">9. I ask GenAI to help me understand my emotional reactions: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="ai_er_9" value="1" required> 1</label>
+                            <label><input type="radio" name="ai_er_9" value="2"> 2</label>
+                            <label><input type="radio" name="ai_er_9" value="3"> 3</label>
+                            <label><input type="radio" name="ai_er_9" value="4"> 4</label>
+                            <label><input type="radio" name="ai_er_9" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h4>Cognitive Reframing</h4>
+                    
+                    <div class="question-group">
+                        <label class="question-label">10. I ask GenAI to suggest alternative perspectives on difficult situations: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="ai_er_10" value="1" required> 1</label>
+                            <label><input type="radio" name="ai_er_10" value="2"> 2</label>
+                            <label><input type="radio" name="ai_er_10" value="3"> 3</label>
+                            <label><input type="radio" name="ai_er_10" value="4"> 4</label>
+                            <label><input type="radio" name="ai_er_10" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">11. I use GenAI to identify positive aspects of challenging experiences: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="ai_er_11" value="1" required> 1</label>
+                            <label><input type="radio" name="ai_er_11" value="2"> 2</label>
+                            <label><input type="radio" name="ai_er_11" value="3"> 3</label>
+                            <label><input type="radio" name="ai_er_11" value="4"> 4</label>
+                            <label><input type="radio" name="ai_er_11" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h4>Linguistic-Cultural Mediation</h4>
+                    
+                    <div class="question-group">
+                        <label class="question-label">12. I consult GenAI about culturally appropriate emotional expressions in English: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="ai_er_12" value="1" required> 1</label>
+                            <label><input type="radio" name="ai_er_12" value="2"> 2</label>
+                            <label><input type="radio" name="ai_er_12" value="3"> 3</label>
+                            <label><input type="radio" name="ai_er_12" value="4"> 4</label>
+                            <label><input type="radio" name="ai_er_12" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">13. I use GenAI to translate emotional nuances between Chinese and English contexts: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="ai_er_13" value="1" required> 1</label>
+                            <label><input type="radio" name="ai_er_13" value="2"> 2</label>
+                            <label><input type="radio" name="ai_er_13" value="3"> 3</label>
+                            <label><input type="radio" name="ai_er_13" value="4"> 4</label>
+                            <label><input type="radio" name="ai_er_13" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">14. I ask GenAI for help navigating emotional communication with international students: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="ai_er_14" value="1" required> 1</label>
+                            <label><input type="radio" name="ai_er_14" value="2"> 2</label>
+                            <label><input type="radio" name="ai_er_14" value="3"> 3</label>
+                            <label><input type="radio" name="ai_er_14" value="4"> 4</label>
+                            <label><input type="radio" name="ai_er_14" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h4>Practical Problem-Solving</h4>
+                    
+                    <div class="question-group">
+                        <label class="question-label">15. I use GenAI to develop strategies for emotion-triggering situations: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="ai_er_15" value="1" required> 1</label>
+                            <label><input type="radio" name="ai_er_15" value="2"> 2</label>
+                            <label><input type="radio" name="ai_er_15" value="3"> 3</label>
+                            <label><input type="radio" name="ai_er_15" value="4"> 4</label>
+                            <label><input type="radio" name="ai_er_15" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">16. I ask GenAI for scripts/language for emotionally difficult conversations: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Never</span>
+                            <label><input type="radio" name="ai_er_16" value="1" required> 1</label>
+                            <label><input type="radio" name="ai_er_16" value="2"> 2</label>
+                            <label><input type="radio" name="ai_er_16" value="3"> 3</label>
+                            <label><input type="radio" name="ai_er_16" value="4"> 4</label>
+                            <label><input type="radio" name="ai_er_16" value="5"> 5</label>
+                            <span class="scale-label">Very frequently</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Part C: Scenario-Based Vignettes -->
+            <section class="survey-section">
+                <h2>Part C: Scenario-Based Vignettes</h2>
+                <p class="section-time">Estimated time: 8-10 minutes</p>
+                <p class="instruction">Read each scenario and indicate your likely responses</p>
+
+                <div class="scenario">
+                    <h3>Scenario 1: Student Comprehension Frustration</h3>
+                    <div class="scenario-text">
+                        <p>You've explained a complex concept three times, but students still seem confused. You notice your frustration building and worry about appearing incompetent due to language barriers.</p>
+                    </div>
+
+                    <p><strong>How likely would you:</strong></p>
+
+                    <div class="question-group">
+                        <label class="question-label">Discuss this with a colleague immediately after class: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Very unlikely</span>
+                            <label><input type="radio" name="s1_colleague" value="1" required> 1</label>
+                            <label><input type="radio" name="s1_colleague" value="2"> 2</label>
+                            <label><input type="radio" name="s1_colleague" value="3"> 3</label>
+                            <label><input type="radio" name="s1_colleague" value="4"> 4</label>
+                            <label><input type="radio" name="s1_colleague" value="5"> 5</label>
+                            <span class="scale-label">Very likely</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">Use GenAI to process your feelings during/after class: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Very unlikely</span>
+                            <label><input type="radio" name="s1_ai_process" value="1" required> 1</label>
+                            <label><input type="radio" name="s1_ai_process" value="2"> 2</label>
+                            <label><input type="radio" name="s1_ai_process" value="3"> 3</label>
+                            <label><input type="radio" name="s1_ai_process" value="4"> 4</label>
+                            <label><input type="radio" name="s1_ai_process" value="5"> 5</label>
+                            <span class="scale-label">Very likely</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">Ask GenAI for alternative explanation strategies: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Very unlikely</span>
+                            <label><input type="radio" name="s1_ai_strategies" value="1" required> 1</label>
+                            <label><input type="radio" name="s1_ai_strategies" value="2"> 2</label>
+                            <label><input type="radio" name="s1_ai_strategies" value="3"> 3</label>
+                            <label><input type="radio" name="s1_ai_strategies" value="4"> 4</label>
+                            <label><input type="radio" name="s1_ai_strategies" value="5"> 5</label>
+                            <span class="scale-label">Very likely</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">Reflect privately without external support: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Very unlikely</span>
+                            <label><input type="radio" name="s1_private" value="1" required> 1</label>
+                            <label><input type="radio" name="s1_private" value="2"> 2</label>
+                            <label><input type="radio" name="s1_private" value="3"> 3</label>
+                            <label><input type="radio" name="s1_private" value="4"> 4</label>
+                            <label><input type="radio" name="s1_private" value="5"> 5</label>
+                            <span class="scale-label">Very likely</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">If you used GenAI, what would be your primary purpose? (select top 2) <span class="required">*</span></label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="s1_purpose" value="Emotional validation"> Emotional validation</label>
+                            <label><input type="checkbox" name="s1_purpose" value="Practical solutions"> Practical solutions</label>
+                            <label><input type="checkbox" name="s1_purpose" value="Reframing perspective"> Reframing perspective</label>
+                            <label><input type="checkbox" name="s1_purpose" value="Linguistic help"> Linguistic help</label>
+                            <label><input type="checkbox" name="s1_purpose" value="Cultural guidance"> Cultural guidance</label>
+                            <label><input type="checkbox" name="s1_purpose" value="Would not use GenAI"> Would not use GenAI</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scenario">
+                    <h3>Scenario 2: Cultural Misunderstanding</h3>
+                    <div class="scenario-text">
+                        <p>An international student publicly challenges your teaching method in a way that feels disrespectful by Chinese cultural standards, leaving you feeling hurt and uncertain how to respond.</p>
+                    </div>
+
+                    <p><strong>How likely would you:</strong></p>
+
+                    <div class="question-group">
+                        <label class="question-label">Seek advice from senior colleagues: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Very unlikely</span>
+                            <label><input type="radio" name="s2_colleague" value="1" required> 1</label>
+                            <label><input type="radio" name="s2_colleague" value="2"> 2</label>
+                            <label><input type="radio" name="s2_colleague" value="3"> 3</label>
+                            <label><input type="radio" name="s2_colleague" value="4"> 4</label>
+                            <label><input type="radio" name="s2_colleague" value="5"> 5</label>
+                            <span class="scale-label">Very likely</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">Consult GenAI about cultural differences in classroom norms: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Very unlikely</span>
+                            <label><input type="radio" name="s2_ai_cultural" value="1" required> 1</label>
+                            <label><input type="radio" name="s2_ai_cultural" value="2"> 2</label>
+                            <label><input type="radio" name="s2_ai_cultural" value="3"> 3</label>
+                            <label><input type="radio" name="s2_ai_cultural" value="4"> 4</label>
+                            <label><input type="radio" name="s2_ai_cultural" value="5"> 5</label>
+                            <span class="scale-label">Very likely</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">Use GenAI to draft a response to the student: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Very unlikely</span>
+                            <label><input type="radio" name="s2_ai_draft" value="1" required> 1</label>
+                            <label><input type="radio" name="s2_ai_draft" value="2"> 2</label>
+                            <label><input type="radio" name="s2_ai_draft" value="3"> 3</label>
+                            <label><input type="radio" name="s2_ai_draft" value="4"> 4</label>
+                            <label><input type="radio" name="s2_ai_draft" value="5"> 5</label>
+                            <span class="scale-label">Very likely</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">Suppress emotions and continue without external support: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Very unlikely</span>
+                            <label><input type="radio" name="s2_suppress" value="1" required> 1</label>
+                            <label><input type="radio" name="s2_suppress" value="2"> 2</label>
+                            <label><input type="radio" name="s2_suppress" value="3"> 3</label>
+                            <label><input type="radio" name="s2_suppress" value="4"> 4</label>
+                            <label><input type="radio" name="s2_suppress" value="5"> 5</label>
+                            <span class="scale-label">Very likely</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">If you used GenAI, what would be your primary purpose? (select top 2) <span class="required">*</span></label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="s2_purpose" value="Emotional validation"> Emotional validation</label>
+                            <label><input type="checkbox" name="s2_purpose" value="Practical solutions"> Practical solutions</label>
+                            <label><input type="checkbox" name="s2_purpose" value="Reframing perspective"> Reframing perspective</label>
+                            <label><input type="checkbox" name="s2_purpose" value="Linguistic help"> Linguistic help</label>
+                            <label><input type="checkbox" name="s2_purpose" value="Cultural guidance"> Cultural guidance</label>
+                            <label><input type="checkbox" name="s2_purpose" value="Would not use GenAI"> Would not use GenAI</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scenario">
+                    <h3>Scenario 3: Linguistic Self-Doubt</h3>
+                    <div class="scenario-text">
+                        <p>During an important lecture, you stumble over English pronunciation multiple times. You notice students exchanging glances and feel embarrassed about your language proficiency.</p>
+                    </div>
+
+                    <p><strong>How likely would you:</strong></p>
+
+                    <div class="question-group">
+                        <label class="question-label">Talk to other EMI teachers about similar experiences: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Very unlikely</span>
+                            <label><input type="radio" name="s3_colleague" value="1" required> 1</label>
+                            <label><input type="radio" name="s3_colleague" value="2"> 2</label>
+                            <label><input type="radio" name="s3_colleague" value="3"> 3</label>
+                            <label><input type="radio" name="s3_colleague" value="4"> 4</label>
+                            <label><input type="radio" name="s3_colleague" value="5"> 5</label>
+                            <span class="scale-label">Very likely</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">Use GenAI to process feelings of inadequacy: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Very unlikely</span>
+                            <label><input type="radio" name="s3_ai_process" value="1" required> 1</label>
+                            <label><input type="radio" name="s3_ai_process" value="2"> 2</label>
+                            <label><input type="radio" name="s3_ai_process" value="3"> 3</label>
+                            <label><input type="radio" name="s3_ai_process" value="4"> 4</label>
+                            <label><input type="radio" name="s3_ai_process" value="5"> 5</label>
+                            <span class="scale-label">Very likely</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">Ask GenAI for pronunciation practice or linguistic support: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Very unlikely</span>
+                            <label><input type="radio" name="s3_ai_linguistic" value="1" required> 1</label>
+                            <label><input type="radio" name="s3_ai_linguistic" value="2"> 2</label>
+                            <label><input type="radio" name="s3_ai_linguistic" value="3"> 3</label>
+                            <label><input type="radio" name="s3_ai_linguistic" value="4"> 4</label>
+                            <label><input type="radio" name="s3_ai_linguistic" value="5"> 5</label>
+                            <span class="scale-label">Very likely</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">Internalize the experience without seeking support: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Very unlikely</span>
+                            <label><input type="radio" name="s3_internalize" value="1" required> 1</label>
+                            <label><input type="radio" name="s3_internalize" value="2"> 2</label>
+                            <label><input type="radio" name="s3_internalize" value="3"> 3</label>
+                            <label><input type="radio" name="s3_internalize" value="4"> 4</label>
+                            <label><input type="radio" name="s3_internalize" value="5"> 5</label>
+                            <span class="scale-label">Very likely</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">If you used GenAI, what would be your primary purpose? (select top 2) <span class="required">*</span></label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="s3_purpose" value="Emotional validation"> Emotional validation</label>
+                            <label><input type="checkbox" name="s3_purpose" value="Practical solutions"> Practical solutions</label>
+                            <label><input type="checkbox" name="s3_purpose" value="Reframing perspective"> Reframing perspective</label>
+                            <label><input type="checkbox" name="s3_purpose" value="Linguistic help"> Linguistic help</label>
+                            <label><input type="checkbox" name="s3_purpose" value="Cultural guidance"> Cultural guidance</label>
+                            <label><input type="checkbox" name="s3_purpose" value="Would not use GenAI"> Would not use GenAI</label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Part D: Comparative Evaluation -->
+            <section class="survey-section">
+                <h2>Part D: Comparative Evaluation</h2>
+                <p class="section-time">Estimated time: 5-7 minutes</p>
+
+                <h3>Perceived Advantages/Disadvantages</h3>
+                <p class="instruction">Compare GenAI versus human colleagues for emotion regulation support (1=Strongly disagree, 5=Strongly agree)</p>
+
+                <div class="subsection">
+                    <h4>GenAI is better than colleagues for:</h4>
+                    
+                    <div class="question-group">
+                        <label class="question-label">1. Providing immediate availability: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Strongly disagree</span>
+                            <label><input type="radio" name="comp_ai_1" value="1" required> 1</label>
+                            <label><input type="radio" name="comp_ai_1" value="2"> 2</label>
+                            <label><input type="radio" name="comp_ai_1" value="3"> 3</label>
+                            <label><input type="radio" name="comp_ai_1" value="4"> 4</label>
+                            <label><input type="radio" name="comp_ai_1" value="5"> 5</label>
+                            <span class="scale-label">Strongly agree</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">2. Maintaining confidentiality: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Strongly disagree</span>
+                            <label><input type="radio" name="comp_ai_2" value="1" required> 1</label>
+                            <label><input type="radio" name="comp_ai_2" value="2"> 2</label>
+                            <label><input type="radio" name="comp_ai_2" value="3"> 3</label>
+                            <label><input type="radio" name="comp_ai_2" value="4"> 4</label>
+                            <label><input type="radio" name="comp_ai_2" value="5"> 5</label>
+                            <span class="scale-label">Strongly agree</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">3. Avoiding judgment: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Strongly disagree</span>
+                            <label><input type="radio" name="comp_ai_3" value="1" required> 1</label>
+                            <label><input type="radio" name="comp_ai_3" value="2"> 2</label>
+                            <label><input type="radio" name="comp_ai_3" value="3"> 3</label>
+                            <label><input type="radio" name="comp_ai_3" value="4"> 4</label>
+                            <label><input type="radio" name="comp_ai_3" value="5"> 5</label>
+                            <span class="scale-label">Strongly agree</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">4. Offering objective perspectives: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Strongly disagree</span>
+                            <label><input type="radio" name="comp_ai_4" value="1" required> 1</label>
+                            <label><input type="radio" name="comp_ai_4" value="2"> 2</label>
+                            <label><input type="radio" name="comp_ai_4" value="3"> 3</label>
+                            <label><input type="radio" name="comp_ai_4" value="4"> 4</label>
+                            <label><input type="radio" name="comp_ai_4" value="5"> 5</label>
+                            <span class="scale-label">Strongly agree</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">5. Addressing linguistic/cultural nuances: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Strongly disagree</span>
+                            <label><input type="radio" name="comp_ai_5" value="1" required> 1</label>
+                            <label><input type="radio" name="comp_ai_5" value="2"> 2</label>
+                            <label><input type="radio" name="comp_ai_5" value="3"> 3</label>
+                            <label><input type="radio" name="comp_ai_5" value="4"> 4</label>
+                            <label><input type="radio" name="comp_ai_5" value="5"> 5</label>
+                            <span class="scale-label">Strongly agree</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subsection">
+                    <h4>Human colleagues are better than GenAI for:</h4>
+                    
+                    <div class="question-group">
+                        <label class="question-label">6. Providing genuine empathy: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Strongly disagree</span>
+                            <label><input type="radio" name="comp_human_1" value="1" required> 1</label>
+                            <label><input type="radio" name="comp_human_1" value="2"> 2</label>
+                            <label><input type="radio" name="comp_human_1" value="3"> 3</label>
+                            <label><input type="radio" name="comp_human_1" value="4"> 4</label>
+                            <label><input type="radio" name="comp_human_1" value="5"> 5</label>
+                            <span class="scale-label">Strongly agree</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">7. Understanding institutional context: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Strongly disagree</span>
+                            <label><input type="radio" name="comp_human_2" value="1" required> 1</label>
+                            <label><input type="radio" name="comp_human_2" value="2"> 2</label>
+                            <label><input type="radio" name="comp_human_2" value="3"> 3</label>
+                            <label><input type="radio" name="comp_human_2" value="4"> 4</label>
+                            <label><input type="radio" name="comp_human_2" value="5"> 5</label>
+                            <span class="scale-label">Strongly agree</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">8. Offering emotionally validating responses: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Strongly disagree</span>
+                            <label><input type="radio" name="comp_human_3" value="1" required> 1</label>
+                            <label><input type="radio" name="comp_human_3" value="2"> 2</label>
+                            <label><input type="radio" name="comp_human_3" value="3"> 3</label>
+                            <label><input type="radio" name="comp_human_3" value="4"> 4</label>
+                            <label><input type="radio" name="comp_human_3" value="5"> 5</label>
+                            <span class="scale-label">Strongly agree</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">9. Sharing lived experience: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Strongly disagree</span>
+                            <label><input type="radio" name="comp_human_4" value="1" required> 1</label>
+                            <label><input type="radio" name="comp_human_4" value="2"> 2</label>
+                            <label><input type="radio" name="comp_human_4" value="3"> 3</label>
+                            <label><input type="radio" name="comp_human_4" value="4"> 4</label>
+                            <label><input type="radio" name="comp_human_4" value="5"> 5</label>
+                            <span class="scale-label">Strongly agree</span>
+                        </div>
+                    </div>
+
+                    <div class="question-group">
+                        <label class="question-label">10. Building ongoing supportive relationships: <span class="required">*</span></label>
+                        <div class="likert-scale">
+                            <span class="scale-label">Strongly disagree</span>
+                            <label><input type="radio" name="comp_human_5" value="1" required> 1</label>
+                            <label><input type="radio" name="comp_human_5" value="2"> 2</label>
+                            <label><input type="radio" name="comp_human_5" value="3"> 3</label>
+                            <label><input type="radio" name="comp_human_5" value="4"> 4</label>
+                            <label><input type="radio" name="comp_human_5" value="5"> 5</label>
+                            <span class="scale-label">Strongly agree</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Relational Perception of GenAI</h3>
+                <p class="instruction">To what extent do you agree: (1=Strongly disagree, 5=Strongly agree)</p>
+
+                <div class="question-group">
+                    <label class="question-label">11. I sometimes feel GenAI "understands" my teaching challenges: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Strongly disagree</span>
+                        <label><input type="radio" name="relational_1" value="1" required> 1</label>
+                        <label><input type="radio" name="relational_1" value="2"> 2</label>
+                        <label><input type="radio" name="relational_1" value="3"> 3</label>
+                        <label><input type="radio" name="relational_1" value="4"> 4</label>
+                        <label><input type="radio" name="relational_1" value="5"> 5</label>
+                        <span class="scale-label">Strongly agree</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">12. I view interactions with GenAI as conversations, not just queries: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Strongly disagree</span>
+                        <label><input type="radio" name="relational_2" value="1" required> 1</label>
+                        <label><input type="radio" name="relational_2" value="2"> 2</label>
+                        <label><input type="radio" name="relational_2" value="3"> 3</label>
+                        <label><input type="radio" name="relational_2" value="4"> 4</label>
+                        <label><input type="radio" name="relational_2" value="5"> 5</label>
+                        <span class="scale-label">Strongly agree</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">13. I've developed preferences for how I interact with specific GenAI tools: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Strongly disagree</span>
+                        <label><input type="radio" name="relational_3" value="1" required> 1</label>
+                        <label><input type="radio" name="relational_3" value="2"> 2</label>
+                        <label><input type="radio" name="relational_3" value="3"> 3</label>
+                        <label><input type="radio" name="relational_3" value="4"> 4</label>
+                        <label><input type="radio" name="relational_3" value="5"> 5</label>
+                        <span class="scale-label">Strongly agree</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">14. I trust GenAI with emotional concerns I wouldn't share with colleagues: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Strongly disagree</span>
+                        <label><input type="radio" name="relational_4" value="1" required> 1</label>
+                        <label><input type="radio" name="relational_4" value="2"> 2</label>
+                        <label><input type="radio" name="relational_4" value="3"> 3</label>
+                        <label><input type="radio" name="relational_4" value="4"> 4</label>
+                        <label><input type="radio" name="relational_4" value="5"> 5</label>
+                        <span class="scale-label">Strongly agree</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">15. GenAI has become part of my emotional support network: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Strongly disagree</span>
+                        <label><input type="radio" name="relational_5" value="1" required> 1</label>
+                        <label><input type="radio" name="relational_5" value="2"> 2</label>
+                        <label><input type="radio" name="relational_5" value="3"> 3</label>
+                        <label><input type="radio" name="relational_5" value="4"> 4</label>
+                        <label><input type="radio" name="relational_5" value="5"> 5</label>
+                        <span class="scale-label">Strongly agree</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Part E: Integration Patterns -->
+            <section class="survey-section">
+                <h2>Part E: Integration Patterns</h2>
+                <p class="section-time">Estimated time: 5-7 minutes</p>
+
+                <h3>Sequential Use</h3>
+                <p class="instruction">When using both GenAI and human support:</p>
+
+                <div class="question-group">
+                    <label class="question-label">1. How often do you use GenAI BEFORE seeking colleague support? <span class="required">*</span></label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="seq_before" value="Always" required> Always</label>
+                        <label><input type="radio" name="seq_before" value="Often"> Often</label>
+                        <label><input type="radio" name="seq_before" value="Sometimes"> Sometimes</label>
+                        <label><input type="radio" name="seq_before" value="Rarely"> Rarely</label>
+                        <label><input type="radio" name="seq_before" value="Never"> Never</label>
+                        <label><input type="radio" name="seq_before" value="N/A"> N/A</label>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">2. How often do you use GenAI AFTER consulting colleagues? <span class="required">*</span></label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="seq_after" value="Always" required> Always</label>
+                        <label><input type="radio" name="seq_after" value="Often"> Often</label>
+                        <label><input type="radio" name="seq_after" value="Sometimes"> Sometimes</label>
+                        <label><input type="radio" name="seq_after" value="Rarely"> Rarely</label>
+                        <label><input type="radio" name="seq_after" value="Never"> Never</label>
+                        <label><input type="radio" name="seq_after" value="N/A"> N/A</label>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">3. When you use both, what does each provide? (Optional)</label>
+                    <div class="text-input-group">
+                        <label>GenAI typically provides:</label>
+                        <textarea name="seq_ai_provides" rows="3" placeholder="Your answer..."></textarea>
+                        
+                        <label>Colleagues typically provide:</label>
+                        <textarea name="seq_colleagues_provides" rows="3" placeholder="Your answer..."></textarea>
+                    </div>
+                </div>
+
+                <h3>Barriers and Concerns</h3>
+                <p class="instruction">Rate your level of concern: (1=Not concerned, 5=Very concerned)</p>
+
+                <div class="question-group">
+                    <label class="question-label">4. Privacy/data security when using GenAI: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Not concerned</span>
+                        <label><input type="radio" name="concern_1" value="1" required> 1</label>
+                        <label><input type="radio" name="concern_1" value="2"> 2</label>
+                        <label><input type="radio" name="concern_1" value="3"> 3</label>
+                        <label><input type="radio" name="concern_1" value="4"> 4</label>
+                        <label><input type="radio" name="concern_1" value="5"> 5</label>
+                        <span class="scale-label">Very concerned</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">5. Institutional disapproval of GenAI use: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Not concerned</span>
+                        <label><input type="radio" name="concern_2" value="1" required> 1</label>
+                        <label><input type="radio" name="concern_2" value="2"> 2</label>
+                        <label><input type="radio" name="concern_2" value="3"> 3</label>
+                        <label><input type="radio" name="concern_2" value="4"> 4</label>
+                        <label><input type="radio" name="concern_2" value="5"> 5</label>
+                        <span class="scale-label">Very concerned</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">6. Over-reliance on GenAI replacing human connection: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Not concerned</span>
+                        <label><input type="radio" name="concern_3" value="1" required> 1</label>
+                        <label><input type="radio" name="concern_3" value="2"> 2</label>
+                        <label><input type="radio" name="concern_3" value="3"> 3</label>
+                        <label><input type="radio" name="concern_3" value="4"> 4</label>
+                        <label><input type="radio" name="concern_3" value="5"> 5</label>
+                        <span class="scale-label">Very concerned</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">7. GenAI providing culturally inappropriate advice: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Not concerned</span>
+                        <label><input type="radio" name="concern_4" value="1" required> 1</label>
+                        <label><input type="radio" name="concern_4" value="2"> 2</label>
+                        <label><input type="radio" name="concern_4" value="3"> 3</label>
+                        <label><input type="radio" name="concern_4" value="4"> 4</label>
+                        <label><input type="radio" name="concern_4" value="5"> 5</label>
+                        <span class="scale-label">Very concerned</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">8. GenAI misunderstanding EMI-specific challenges: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Not concerned</span>
+                        <label><input type="radio" name="concern_5" value="1" required> 1</label>
+                        <label><input type="radio" name="concern_5" value="2"> 2</label>
+                        <label><input type="radio" name="concern_5" value="3"> 3</label>
+                        <label><input type="radio" name="concern_5" value="4"> 4</label>
+                        <label><input type="radio" name="concern_5" value="5"> 5</label>
+                        <span class="scale-label">Very concerned</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Part F: Outcomes and Well-being -->
+            <section class="survey-section">
+                <h2>Part F: Outcomes and Well-being</h2>
+                <p class="section-time">Estimated time: 5 minutes</p>
+
+                <h3>Emotional Well-being</h3>
+                <p class="instruction">Rate your agreement: (1=Strongly disagree, 5=Strongly agree)</p>
+
+                <div class="question-group">
+                    <label class="question-label">1. I generally feel emotionally supported in my EMI teaching role: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Strongly disagree</span>
+                        <label><input type="radio" name="wellbeing_1" value="1" required> 1</label>
+                        <label><input type="radio" name="wellbeing_1" value="2"> 2</label>
+                        <label><input type="radio" name="wellbeing_1" value="3"> 3</label>
+                        <label><input type="radio" name="wellbeing_1" value="4"> 4</label>
+                        <label><input type="radio" name="wellbeing_1" value="5"> 5</label>
+                        <span class="scale-label">Strongly agree</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">2. I have adequate strategies for managing teaching-related stress: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Strongly disagree</span>
+                        <label><input type="radio" name="wellbeing_2" value="1" required> 1</label>
+                        <label><input type="radio" name="wellbeing_2" value="2"> 2</label>
+                        <label><input type="radio" name="wellbeing_2" value="3"> 3</label>
+                        <label><input type="radio" name="wellbeing_2" value="4"> 4</label>
+                        <label><input type="radio" name="wellbeing_2" value="5"> 5</label>
+                        <span class="scale-label">Strongly agree</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">3. I feel isolated in dealing with EMI teaching challenges: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Strongly disagree</span>
+                        <label><input type="radio" name="wellbeing_3" value="1" required> 1</label>
+                        <label><input type="radio" name="wellbeing_3" value="2"> 2</label>
+                        <label><input type="radio" name="wellbeing_3" value="3"> 3</label>
+                        <label><input type="radio" name="wellbeing_3" value="4"> 4</label>
+                        <label><input type="radio" name="wellbeing_3" value="5"> 5</label>
+                        <span class="scale-label">Strongly agree</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">4. Using GenAI has improved my emotional well-being as a teacher: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Strongly disagree</span>
+                        <label><input type="radio" name="wellbeing_4" value="1" required> 1</label>
+                        <label><input type="radio" name="wellbeing_4" value="2"> 2</label>
+                        <label><input type="radio" name="wellbeing_4" value="3"> 3</label>
+                        <label><input type="radio" name="wellbeing_4" value="4"> 4</label>
+                        <label><input type="radio" name="wellbeing_4" value="5"> 5</label>
+                        <span class="scale-label">Strongly agree</span>
+                    </div>
+                </div>
+
+                <h3>Professional Efficacy</h3>
+                <p class="instruction">Since incorporating GenAI into your emotion regulation practices: (1=Much worse, 5=Much better)</p>
+
+                <div class="question-group">
+                    <label class="question-label">5. My confidence in handling difficult classroom situations: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Much worse</span>
+                        <label><input type="radio" name="efficacy_1" value="1" required> 1</label>
+                        <label><input type="radio" name="efficacy_1" value="2"> 2</label>
+                        <label><input type="radio" name="efficacy_1" value="3"> 3</label>
+                        <label><input type="radio" name="efficacy_1" value="4"> 4</label>
+                        <label><input type="radio" name="efficacy_1" value="5"> 5</label>
+                        <span class="scale-label">Much better</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">6. My ability to maintain composure during challenges: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Much worse</span>
+                        <label><input type="radio" name="efficacy_2" value="1" required> 1</label>
+                        <label><input type="radio" name="efficacy_2" value="2"> 2</label>
+                        <label><input type="radio" name="efficacy_2" value="3"> 3</label>
+                        <label><input type="radio" name="efficacy_2" value="4"> 4</label>
+                        <label><input type="radio" name="efficacy_2" value="5"> 5</label>
+                        <span class="scale-label">Much better</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">7. My overall satisfaction with EMI teaching: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Much worse</span>
+                        <label><input type="radio" name="efficacy_3" value="1" required> 1</label>
+                        <label><input type="radio" name="efficacy_3" value="2"> 2</label>
+                        <label><input type="radio" name="efficacy_3" value="3"> 3</label>
+                        <label><input type="radio" name="efficacy_3" value="4"> 4</label>
+                        <label><input type="radio" name="efficacy_3" value="5"> 5</label>
+                        <span class="scale-label">Much better</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">8. My sense of professional competence: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Much worse</span>
+                        <label><input type="radio" name="efficacy_4" value="1" required> 1</label>
+                        <label><input type="radio" name="efficacy_4" value="2"> 2</label>
+                        <label><input type="radio" name="efficacy_4" value="3"> 3</label>
+                        <label><input type="radio" name="efficacy_4" value="4"> 4</label>
+                        <label><input type="radio" name="efficacy_4" value="5"> 5</label>
+                        <span class="scale-label">Much better</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Part G: Open Response -->
+            <section class="survey-section">
+                <h2>Part G: Open Response</h2>
+                <p class="section-time">Estimated time: 5 minutes (Optional)</p>
+
+                <div class="question-group">
+                    <label class="question-label">1. Describe a specific instance where GenAI helped you process or regulate emotions related to EMI teaching:</label>
+                    <textarea name="open_1" rows="5" placeholder="Your answer..."></textarea>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">2. What aspects of GenAI make it particularly useful (or not useful) for emotional support in your EMI teaching context?</label>
+                    <textarea name="open_2" rows="5" placeholder="Your answer..."></textarea>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">3. Any additional thoughts on how AI is changing your emotional experiences as an EMI teacher:</label>
+                    <textarea name="open_3" rows="5" placeholder="Your answer..."></textarea>
+                </div>
+            </section>
+
+            <div class="submit-section">
+                <button type="submit" class="submit-btn">Submit Survey</button>
+            </div>
+        </form>
+
+        <div id="thankYou" class="thank-you" style="display: none;">
+            <h2>Thank you for your participation!</h2>
+            <p>Your responses have been successfully submitted and will contribute to our understanding of AI integration in EMI teaching contexts.</p>
+            <p>If you have any questions about this research, please contact the research team.</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>
