@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EMI Teachers' AI & Emotion Regulation Survey</title>
+    <title>EMI Teachers' AI & Emotion Regulation Survey (China & Hong Kong)</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="container">
         <header>
             <h1>AI as Relational Actor in EMI Teachers' Emotion Regulation</h1>
-            <p class="subtitle">Expanding the Interpersonal Dimensions of Emotional Work</p>
+            <p class="subtitle">Expanding the Interpersonal Dimensions of Emotional Work in Chinese Contexts</p>
             <div class="intro">
-                <p>Thank you for participating in this research study. This survey investigates how English-Medium Instruction (EMI) teachers in mainland China use generative AI (GenAI) in their emotion regulation practices.</p>
+                <p>Thank you for participating in this research study. This survey investigates how English-Medium Instruction (EMI) teachers in mainland China and Hong Kong use generative AI (GenAI) in their emotion regulation practices.</p>
                 <p><strong>Estimated completion time:</strong> 30-35 minutes</p>
                 <p><strong>Confidentiality:</strong> All responses are anonymous and will be used for research purposes only.</p>
             </div>
@@ -45,7 +45,16 @@
                 </div>
 
                 <div class="question-group">
-                    <label class="question-label">3. Years of EMI teaching experience: <span class="required">*</span></label>
+                    <label class="question-label">3. Teaching location: <span class="required">*</span></label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="location" value="Mainland China" required> Mainland China</label>
+                        <label><input type="radio" name="location" value="Hong Kong SAR"> Hong Kong SAR</label>
+                        <label><input type="radio" name="location" value="Other"> Other: <input type="text" name="location_other" class="inline-text"></label>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">4. Years of EMI teaching experience: <span class="required">*</span></label>
                     <div class="radio-group">
                         <label><input type="radio" name="experience" value="<2" required> Less than 2 years</label>
                         <label><input type="radio" name="experience" value="2-5"> 2-5 years</label>
@@ -56,28 +65,30 @@
                 </div>
 
                 <div class="question-group">
-                    <label class="question-label">4. Institution type: <span class="required">*</span></label>
+                    <label class="question-label">5. Institution type: <span class="required">*</span></label>
                     <div class="radio-group">
-                        <label><input type="radio" name="institution" value="Research-intensive university" required> Research-intensive university</label>
-                        <label><input type="radio" name="institution" value="Teaching-focused university"> Teaching-focused university</label>
-                        <label><input type="radio" name="institution" value="Vocational college"> Vocational college</label>
+                        <label><input type="radio" name="institution" value="Double First-Class/985/211 university" required> Double First-Class/985/211 university</label>
+                        <label><input type="radio" name="institution" value="Provincial/municipal university"> Provincial/municipal university</label>
+                        <label><input type="radio" name="institution" value="Vocational/polytechnic college"> Vocational/polytechnic college</label>
+                        <label><input type="radio" name="institution" value="Private/independent college"> Private/independent college</label>
                         <label><input type="radio" name="institution" value="Other"> Other: <input type="text" name="institution_other" class="inline-text"></label>
                     </div>
                 </div>
 
                 <div class="question-group">
-                    <label class="question-label">5. Disciplinary area: <span class="required">*</span></label>
+                    <label class="question-label">6. Disciplinary area: <span class="required">*</span></label>
                     <div class="radio-group">
-                        <label><input type="radio" name="discipline" value="STEM" required> STEM</label>
+                        <label><input type="radio" name="discipline" value="STEM (Science, Technology, Engineering, Mathematics)" required> STEM (Science, Technology, Engineering, Mathematics)</label>
                         <label><input type="radio" name="discipline" value="Social Sciences"> Social Sciences</label>
                         <label><input type="radio" name="discipline" value="Humanities"> Humanities</label>
-                        <label><input type="radio" name="discipline" value="Business"> Business</label>
+                        <label><input type="radio" name="discipline" value="Business/Economics/Management"> Business/Economics/Management</label>
+                        <label><input type="radio" name="discipline" value="Medical/Health Sciences"> Medical/Health Sciences</label>
                         <label><input type="radio" name="discipline" value="Other"> Other: <input type="text" name="discipline_other" class="inline-text"></label>
                     </div>
                 </div>
 
                 <div class="question-group">
-                    <label class="question-label">6. English proficiency self-assessment (1=Basic, 5=Native-like): <span class="required">*</span></label>
+                    <label class="question-label">7. English proficiency self-assessment (1=Basic, 5=Native-like): <span class="required">*</span></label>
                     <div class="likert-scale">
                         <label><input type="radio" name="english_proficiency" value="1" required> 1</label>
                         <label><input type="radio" name="english_proficiency" value="2"> 2</label>
@@ -88,11 +99,12 @@
                 </div>
 
                 <div class="question-group">
-                    <label class="question-label">7. Primary language(s) of instruction: <span class="required">*</span></label>
+                    <label class="question-label">8. Primary language(s) of instruction: <span class="required">*</span></label>
                     <div class="radio-group">
                         <label><input type="radio" name="language_instruction" value="English only" required> English only</label>
-                        <label><input type="radio" name="language_instruction" value="Mainly English with some Chinese"> Mainly English with some Chinese</label>
-                        <label><input type="radio" name="language_instruction" value="Balanced bilingual"> Balanced bilingual</label>
+                        <label><input type="radio" name="language_instruction" value="Mainly English with occasional Chinese/Cantonese"> Mainly English with occasional Chinese/Cantonese</label>
+                        <label><input type="radio" name="language_instruction" value="Balanced bilingual (English-Chinese/Cantonese)"> Balanced bilingual (English-Chinese/Cantonese)</label>
+                        <label><input type="radio" name="language_instruction" value="Mainly Chinese/Cantonese with some English"> Mainly Chinese/Cantonese with some English</label>
                         <label><input type="radio" name="language_instruction" value="Other"> Other: <input type="text" name="language_instruction_other" class="inline-text"></label>
                     </div>
                 </div>
@@ -100,7 +112,7 @@
                 <h3>AI Use Context</h3>
 
                 <div class="question-group">
-                    <label class="question-label">8. How long have you been using GenAI tools (ChatGPT, Claude, etc.)? <span class="required">*</span></label>
+                    <label class="question-label">9. How long have you been using GenAI tools? <span class="required">*</span></label>
                     <div class="radio-group">
                         <label><input type="radio" name="ai_duration" value="Never used" required> Never used</label>
                         <label><input type="radio" name="ai_duration" value="<6 months"> Less than 6 months</label>
@@ -111,7 +123,7 @@
                 </div>
 
                 <div class="question-group">
-                    <label class="question-label">9. Frequency of GenAI use for teaching-related purposes: <span class="required">*</span></label>
+                    <label class="question-label">10. Frequency of GenAI use for teaching-related purposes: <span class="required">*</span></label>
                     <div class="radio-group">
                         <label><input type="radio" name="ai_frequency" value="Daily" required> Daily</label>
                         <label><input type="radio" name="ai_frequency" value="Several times/week"> Several times per week</label>
@@ -123,14 +135,28 @@
                 </div>
 
                 <div class="question-group">
-                    <label class="question-label">10. Primary GenAI tools used (select all that apply): <span class="required">*</span></label>
+                    <label class="question-label">11. Primary GenAI tools used (select all that apply): <span class="required">*</span></label>
                     <div class="checkbox-group">
                         <label><input type="checkbox" name="ai_tools" value="ChatGPT"> ChatGPT</label>
                         <label><input type="checkbox" name="ai_tools" value="Claude"> Claude</label>
-                        <label><input type="checkbox" name="ai_tools" value="Gemini"> Gemini</label>
-                        <label><input type="checkbox" name="ai_tools" value="Chinese platforms"> Chinese platforms (Kimi, Doubao, etc.)</label>
-                        <label><input type="checkbox" name="ai_tools" value="Other"> Other: <input type="text" name="ai_tools_other" class="inline-text"></label>
+                        <label><input type="checkbox" name="ai_tools" value="Gemini"> Gemini (Google Bard)</label>
+                        <label><input type="checkbox" name="ai_tools" value="Kimi (月之暗面)"> Kimi (月之暗面)</label>
+                        <label><input type="checkbox" name="ai_tools" value="Doubao (豆包)"> Doubao (豆包)</label>
+                        <label><input type="checkbox" name="ai_tools" value="Tongyi Qianwen (通义千问)"> Tongyi Qianwen (通义千问)</label>
+                        <label><input type="checkbox" name="ai_tools" value="Wenxin Yiyan (文心一言)"> Wenxin Yiyan (文心一言)</label>
+                        <label><input type="checkbox" name="ai_tools" value="Other Chinese platforms"> Other Chinese platforms: <input type="text" name="ai_tools_chinese_other" class="inline-text"></label>
+                        <label><input type="checkbox" name="ai_tools" value="Other international platforms"> Other international platforms: <input type="text" name="ai_tools_other" class="inline-text"></label>
                         <label><input type="checkbox" name="ai_tools" value="None"> None</label>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">12. Do you primarily use GenAI in English, Chinese, or both? <span class="required">*</span></label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="ai_language" value="Primarily English" required> Primarily English</label>
+                        <label><input type="radio" name="ai_language" value="Primarily Chinese/Cantonese"> Primarily Chinese/Cantonese</label>
+                        <label><input type="radio" name="ai_language" value="Both equally"> Both equally</label>
+                        <label><input type="radio" name="ai_language" value="Depends on the task"> Depends on the task</label>
                     </div>
                 </div>
             </section>
@@ -220,7 +246,7 @@
                     </div>
 
                     <div class="question-group">
-                        <label class="question-label">6. I consult department heads about teaching challenges: <span class="required">*</span></label>
+                        <label class="question-label">6. I consult department heads/program coordinators about teaching challenges: <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Never</span>
                             <label><input type="radio" name="trad_er_6" value="1" required> 1</label>
@@ -313,7 +339,7 @@
                     <h4>Linguistic-Cultural Mediation</h4>
                     
                     <div class="question-group">
-                        <label class="question-label">12. I consult GenAI about culturally appropriate emotional expressions in English: <span class="required">*</span></label>
+                        <label class="question-label">12. I consult GenAI about culturally appropriate ways to express emotions in English academic contexts: <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Never</span>
                             <label><input type="radio" name="ai_er_12" value="1" required> 1</label>
@@ -326,7 +352,7 @@
                     </div>
 
                     <div class="question-group">
-                        <label class="question-label">13. I use GenAI to translate emotional nuances between Chinese and English contexts: <span class="required">*</span></label>
+                        <label class="question-label">13. I use GenAI to translate or navigate emotional nuances between Chinese and English: <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Never</span>
                             <label><input type="radio" name="ai_er_13" value="1" required> 1</label>
@@ -339,7 +365,7 @@
                     </div>
 
                     <div class="question-group">
-                        <label class="question-label">14. I ask GenAI for help navigating emotional communication with international students: <span class="required">*</span></label>
+                        <label class="question-label">14. I ask GenAI for help navigating cross-cultural emotional communication with students: <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Never</span>
                             <label><input type="radio" name="ai_er_14" value="1" required> 1</label>
@@ -369,7 +395,7 @@
                     </div>
 
                     <div class="question-group">
-                        <label class="question-label">16. I ask GenAI for scripts/language for emotionally difficult conversations: <span class="required">*</span></label>
+                        <label class="question-label">16. I ask GenAI for scripts/language for emotionally difficult conversations with students or colleagues: <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Never</span>
                             <label><input type="radio" name="ai_er_16" value="1" required> 1</label>
@@ -390,9 +416,9 @@
                 <p class="instruction">Read each scenario and indicate your likely responses</p>
 
                 <div class="scenario">
-                    <h3>Scenario 1: Student Comprehension Frustration</h3>
+                    <h3>Scenario 1: Student Comprehension Gap</h3>
                     <div class="scenario-text">
-                        <p>You've explained a complex concept three times, but students still seem confused. You notice your frustration building and worry about appearing incompetent due to language barriers.</p>
+                        <p>You've explained a complex concept multiple times in English, but students still appear confused and reluctant to ask questions. You feel frustrated and worry that your English proficiency or teaching approach may be inadequate for EMI.</p>
                     </div>
 
                     <p><strong>How likely would you:</strong></p>
@@ -463,9 +489,9 @@
                 </div>
 
                 <div class="scenario">
-                    <h3>Scenario 2: Cultural Misunderstanding</h3>
+                    <h3>Scenario 2: Face-Threatening Classroom Interaction</h3>
                     <div class="scenario-text">
-                        <p>An international student publicly challenges your teaching method in a way that feels disrespectful by Chinese cultural standards, leaving you feeling hurt and uncertain how to respond.</p>
+                        <p>A student publicly questions your explanation in a direct manner that feels face-threatening in Chinese cultural context. You feel embarrassed and uncertain about how to respond while maintaining harmony (和谐) and your authority as a teacher.</p>
                     </div>
 
                     <p><strong>How likely would you:</strong></p>
@@ -484,7 +510,7 @@
                     </div>
 
                     <div class="question-group">
-                        <label class="question-label">Consult GenAI about cultural differences in classroom norms: <span class="required">*</span></label>
+                        <label class="question-label">Consult GenAI about how to navigate this situation culturally: <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Very unlikely</span>
                             <label><input type="radio" name="s2_ai_cultural" value="1" required> 1</label>
@@ -536,9 +562,9 @@
                 </div>
 
                 <div class="scenario">
-                    <h3>Scenario 3: Linguistic Self-Doubt</h3>
+                    <h3>Scenario 3: Linguistic Anxiety in High-Stakes Context</h3>
                     <div class="scenario-text">
-                        <p>During an important lecture, you stumble over English pronunciation multiple times. You notice students exchanging glances and feel embarrassed about your language proficiency.</p>
+                        <p>During an observed lecture (e.g., teaching evaluation or open class), you make several English errors and notice uncertainty in your expression. You worry about judgment from observers regarding your English proficiency and teaching competence.</p>
                     </div>
 
                     <p><strong>How likely would you:</strong></p>
@@ -570,7 +596,7 @@
                     </div>
 
                     <div class="question-group">
-                        <label class="question-label">Ask GenAI for pronunciation practice or linguistic support: <span class="required">*</span></label>
+                        <label class="question-label">Ask GenAI for linguistic support or practice: <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Very unlikely</span>
                             <label><input type="radio" name="s3_ai_linguistic" value="1" required> 1</label>
@@ -621,7 +647,7 @@
                     <h4>GenAI is better than colleagues for:</h4>
                     
                     <div class="question-group">
-                        <label class="question-label">1. Providing immediate availability: <span class="required">*</span></label>
+                        <label class="question-label">1. Providing immediate availability (24/7 access): <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Strongly disagree</span>
                             <label><input type="radio" name="comp_ai_1" value="1" required> 1</label>
@@ -634,7 +660,7 @@
                     </div>
 
                     <div class="question-group">
-                        <label class="question-label">2. Maintaining confidentiality: <span class="required">*</span></label>
+                        <label class="question-label">2. Maintaining confidentiality/avoiding workplace gossip: <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Strongly disagree</span>
                             <label><input type="radio" name="comp_ai_2" value="1" required> 1</label>
@@ -647,7 +673,7 @@
                     </div>
 
                     <div class="question-group">
-                        <label class="question-label">3. Avoiding judgment: <span class="required">*</span></label>
+                        <label class="question-label">3. Avoiding judgment/saving face (保面子): <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Strongly disagree</span>
                             <label><input type="radio" name="comp_ai_3" value="1" required> 1</label>
@@ -660,7 +686,7 @@
                     </div>
 
                     <div class="question-group">
-                        <label class="question-label">4. Offering objective perspectives: <span class="required">*</span></label>
+                        <label class="question-label">4. Offering objective, unbiased perspectives: <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Strongly disagree</span>
                             <label><input type="radio" name="comp_ai_4" value="1" required> 1</label>
@@ -673,7 +699,7 @@
                     </div>
 
                     <div class="question-group">
-                        <label class="question-label">5. Addressing linguistic/cultural nuances: <span class="required">*</span></label>
+                        <label class="question-label">5. Addressing linguistic/cultural nuances in bilingual contexts: <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Strongly disagree</span>
                             <label><input type="radio" name="comp_ai_5" value="1" required> 1</label>
@@ -690,7 +716,7 @@
                     <h4>Human colleagues are better than GenAI for:</h4>
                     
                     <div class="question-group">
-                        <label class="question-label">6. Providing genuine empathy: <span class="required">*</span></label>
+                        <label class="question-label">6. Providing genuine empathy and emotional warmth (人情味): <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Strongly disagree</span>
                             <label><input type="radio" name="comp_human_1" value="1" required> 1</label>
@@ -703,7 +729,7 @@
                     </div>
 
                     <div class="question-group">
-                        <label class="question-label">7. Understanding institutional context: <span class="required">*</span></label>
+                        <label class="question-label">7. Understanding institutional/departmental context and politics: <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Strongly disagree</span>
                             <label><input type="radio" name="comp_human_2" value="1" required> 1</label>
@@ -716,7 +742,7 @@
                     </div>
 
                     <div class="question-group">
-                        <label class="question-label">8. Offering emotionally validating responses: <span class="required">*</span></label>
+                        <label class="question-label">8. Offering emotionally validating responses based on shared experience: <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Strongly disagree</span>
                             <label><input type="radio" name="comp_human_3" value="1" required> 1</label>
@@ -729,7 +755,7 @@
                     </div>
 
                     <div class="question-group">
-                        <label class="question-label">9. Sharing lived experience: <span class="required">*</span></label>
+                        <label class="question-label">9. Sharing lived experience as EMI teachers in China/Hong Kong: <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Strongly disagree</span>
                             <label><input type="radio" name="comp_human_4" value="1" required> 1</label>
@@ -742,7 +768,7 @@
                     </div>
 
                     <div class="question-group">
-                        <label class="question-label">10. Building ongoing supportive relationships: <span class="required">*</span></label>
+                        <label class="question-label">10. Building ongoing supportive relationships (关系): <span class="required">*</span></label>
                         <div class="likert-scale">
                             <span class="scale-label">Strongly disagree</span>
                             <label><input type="radio" name="comp_human_5" value="1" required> 1</label>
@@ -759,7 +785,7 @@
                 <p class="instruction">To what extent do you agree: (1=Strongly disagree, 5=Strongly agree)</p>
 
                 <div class="question-group">
-                    <label class="question-label">11. I sometimes feel GenAI "understands" my teaching challenges: <span class="required">*</span></label>
+                    <label class="question-label">11. I sometimes feel GenAI "understands" my EMI teaching challenges: <span class="required">*</span></label>
                     <div class="likert-scale">
                         <span class="scale-label">Strongly disagree</span>
                         <label><input type="radio" name="relational_1" value="1" required> 1</label>
@@ -772,7 +798,7 @@
                 </div>
 
                 <div class="question-group">
-                    <label class="question-label">12. I view interactions with GenAI as conversations, not just queries: <span class="required">*</span></label>
+                    <label class="question-label">12. I view interactions with GenAI as conversations, not just information queries: <span class="required">*</span></label>
                     <div class="likert-scale">
                         <span class="scale-label">Strongly disagree</span>
                         <label><input type="radio" name="relational_2" value="1" required> 1</label>
@@ -840,7 +866,7 @@
                         <label><input type="radio" name="seq_before" value="Sometimes"> Sometimes</label>
                         <label><input type="radio" name="seq_before" value="Rarely"> Rarely</label>
                         <label><input type="radio" name="seq_before" value="Never"> Never</label>
-                        <label><input type="radio" name="seq_before" value="N/A"> N/A</label>
+                        <label><input type="radio" name="seq_before" value="N/A"> N/A - I don't use both</label>
                     </div>
                 </div>
 
@@ -852,7 +878,7 @@
                         <label><input type="radio" name="seq_after" value="Sometimes"> Sometimes</label>
                         <label><input type="radio" name="seq_after" value="Rarely"> Rarely</label>
                         <label><input type="radio" name="seq_after" value="Never"> Never</label>
-                        <label><input type="radio" name="seq_after" value="N/A"> N/A</label>
+                        <label><input type="radio" name="seq_after" value="N/A"> N/A - I don't use both</label>
                     </div>
                 </div>
 
@@ -884,7 +910,7 @@
                 </div>
 
                 <div class="question-group">
-                    <label class="question-label">5. Institutional disapproval of GenAI use: <span class="required">*</span></label>
+                    <label class="question-label">5. Institutional policies or disapproval of GenAI use: <span class="required">*</span></label>
                     <div class="likert-scale">
                         <span class="scale-label">Not concerned</span>
                         <label><input type="radio" name="concern_2" value="1" required> 1</label>
@@ -910,7 +936,7 @@
                 </div>
 
                 <div class="question-group">
-                    <label class="question-label">7. GenAI providing culturally inappropriate advice: <span class="required">*</span></label>
+                    <label class="question-label">7. GenAI providing culturally inappropriate advice for Chinese contexts: <span class="required">*</span></label>
                     <div class="likert-scale">
                         <span class="scale-label">Not concerned</span>
                         <label><input type="radio" name="concern_4" value="1" required> 1</label>
@@ -923,7 +949,7 @@
                 </div>
 
                 <div class="question-group">
-                    <label class="question-label">8. GenAI misunderstanding EMI-specific challenges: <span class="required">*</span></label>
+                    <label class="question-label">8. GenAI misunderstanding EMI-specific challenges in Chinese higher education: <span class="required">*</span></label>
                     <div class="likert-scale">
                         <span class="scale-label">Not concerned</span>
                         <label><input type="radio" name="concern_5" value="1" required> 1</label>
@@ -931,6 +957,19 @@
                         <label><input type="radio" name="concern_5" value="3"> 3</label>
                         <label><input type="radio" name="concern_5" value="4"> 4</label>
                         <label><input type="radio" name="concern_5" value="5"> 5</label>
+                        <span class="scale-label">Very concerned</span>
+                    </div>
+                </div>
+
+                <div class="question-group">
+                    <label class="question-label">9. Access restrictions to international GenAI platforms: <span class="required">*</span></label>
+                    <div class="likert-scale">
+                        <span class="scale-label">Not concerned</span>
+                        <label><input type="radio" name="concern_6" value="1" required> 1</label>
+                        <label><input type="radio" name="concern_6" value="2"> 2</label>
+                        <label><input type="radio" name="concern_6" value="3"> 3</label>
+                        <label><input type="radio" name="concern_6" value="4"> 4</label>
+                        <label><input type="radio" name="concern_6" value="5"> 5</label>
                         <span class="scale-label">Very concerned</span>
                     </div>
                 </div>
@@ -1068,7 +1107,7 @@
                 </div>
 
                 <div class="question-group">
-                    <label class="question-label">3. Any additional thoughts on how AI is changing your emotional experiences as an EMI teacher:</label>
+                    <label class="question-label">3. Any additional thoughts on how AI is changing your emotional experiences as an EMI teacher in China/Hong Kong:</label>
                     <textarea name="open_3" rows="5" placeholder="Your answer..."></textarea>
                 </div>
             </section>
@@ -1080,7 +1119,7 @@
 
         <div id="thankYou" class="thank-you" style="display: none;">
             <h2>Thank you for your participation!</h2>
-            <p>Your responses have been successfully submitted and will contribute to our understanding of AI integration in EMI teaching contexts.</p>
+            <p>Your responses have been successfully submitted and will contribute to our understanding of AI integration in EMI teaching contexts in China and Hong Kong.</p>
             <p>If you have any questions about this research, please contact the research team.</p>
         </div>
     </div>
